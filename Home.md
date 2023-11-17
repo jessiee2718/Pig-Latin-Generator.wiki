@@ -1,0 +1,1 @@
+uhhh idk how all this git hib stuff works. At this stage, as an 18 year old, I'm starting a little portfolio so by the time I graduate I have projects in my back pocket to show to potential employers down the track! <3
